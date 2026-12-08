@@ -64,4 +64,4 @@ Algebraic notation names squares with the same file letter and rank number, so e
 
 ## Takeaway
 
-File number plus rank number: even is dark, odd is light. Two squares share a colour when the total of their file and rank differences is even. With that you can name square colours, identify which bishop moved, and judge wrong-colour-bishop endings quickly. If you want a deeper walk through how files and ranks are numbered and named, the [ChessMoveCalc coordinates guide](https://chessmovecalc.com/blog/chess-coordinates-explained/) covers the naming system and how to memorise it.
+File number plus rank number: even is dark, odd is light. Two squares share a colour when the total of their file and rank differences is even. With that you can name square colours, identify which bishop moved, and judge wrong-colour-bishop endings quickly. To test the rule yourself, [set up a board and check the squares](https://chessmovecalc.com/blog/chess-board-setup/) one by one against the file-plus-rank total.
